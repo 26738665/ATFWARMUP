@@ -2,7 +2,7 @@
 
 A to-do list web app with user accounts. People sign up, make lists, add items and tick them off. Everything is stored on the server, so the same lists show up on any browser or device.
 
-**Live app:** _add the deployed URL here_
+**Live app:** https://todo-app-5tf1.onrender.com
 **Test account:** `judge@example.com` / `JudgeTest2026!` (three lists, a mix of done and open items, one overdue)
 
 ## What it does
@@ -76,3 +76,9 @@ Any host that runs Node and gives you a Postgres connection string works the sam
 - Passwords longer than 72 characters are rejected (a bcrypt limit).
 - There is no password reset, so a forgotten password means a new account.
 - Renaming a list uses the browser's built-in prompt box.
+
+## Test account
+
+- Email: judge@example.com
+- Password: JudgeTest2026!
+- The free hosting tier sleeps when idle, so the first load can take about a minute.
