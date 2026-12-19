@@ -83,3 +83,8 @@ dialog::backdrop { background: rgba(0,0,0,.5); }
 .grip { flex: none; touch-action: none; cursor: grab; border: 0; background: none; color: var(--muted); font-size: 1.2rem; min-width: 32px; min-height: 44px; padding: 0; margin-left: -4px; border-radius: 8px; }
 .grip:hover { color: var(--text); }
 .item.dragging { opacity: .6; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+
+.pw-wrap { position: relative; }
+.pw-wrap input { padding-right: 48px; }
+.pw-toggle { position: absolute; top: 0; right: 0; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: transparent; border: 0; color: var(--muted, var(--text)); cursor: pointer; border-radius: 8px; }
+.pw-toggle:hover { color: var(--accent); }
